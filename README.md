@@ -2,11 +2,6 @@
 
 [CLICK HERE TO DOWNLOAD THE PDF DASHBOARD Click](./DS%20INTERNSHIP/CodSoft_Visualizations.pdf) – 
 
-📊 Visualization Dashboard
-📥 Access the Dashboard
-
-🔗 ./DS%20INTERNSHIP/CodSoft_Visualizations.pdf
-
 📖 Overview
 
 The Visualization Dashboard is a comprehensive collection of analytical visualizations, machine learning model comparisons, performance evaluations, and key insights developed throughout the five Data Science projects completed during my Data Science Internship at CodSoft.
