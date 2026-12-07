@@ -42,7 +42,7 @@ Missing value analysis
 Class distribution visualizations
 📈 Statistical & Trend Analysis
 
-Charts designed to identify important trends and relationships:
+THESE CHARTS ARE DESIGNED TO IDENTIFY IMPORTANT TRENDS AND RELATIONSHIPS: 
 
 Category-wise comparisons
 Trend and pattern analysis
