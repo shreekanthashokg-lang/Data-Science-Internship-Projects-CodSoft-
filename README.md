@@ -135,7 +135,7 @@ Areas requiring preprocessing improvements
 
 These insights guided important decisions throughout the machine learning workflow and significantly improved the quality of model development.
 
-⚙️ End-to-End Data Science Workflow
+⚙️ COMPLETE END-TO-END DATA SCIENCE WORKFLOW 
 
 The visualizations collectively represent all stages of a complete data science and machine learning pipeline:
 
