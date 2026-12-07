@@ -110,7 +110,7 @@ Where applicable, additional evaluation metrics were used to ensure that each mo
 
 The comparative visualizations help demonstrate not only which model performed better but also why certain models outperformed others, providing deeper insight into algorithm behavior.
 
-📈 Analytical Insights Through Visualization
+📈 ANALYTICAL INSIGHTS THROUGH VISUALIZATION 
 
 Visualization played a central role throughout every project and served as a critical analytical tool for decision-making.
 
