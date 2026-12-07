@@ -66,7 +66,8 @@ Feature importance visualizations
 Classification and regression evaluation charts
 📋 Project-Specific Findings
 
-Each project contributes unique visual insights including:
+EACH OF THIS PROJECT CONTRIBUTES UNIQUE VISUAL INSIGHTS 
+INCLUDING THE FOLLOWING :
 
 Key observations
 Dataset-specific trends
