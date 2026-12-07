@@ -80,7 +80,7 @@ One of the most important sections of the dashboard focuses on the comparison of
 
 Different algorithms were trained, evaluated, and compared to identify the most suitable models for each problem. The dashboard visually demonstrates how these algorithms performed under different conditions and datasets.
 
-Models Evaluated
+COMPLETE MODLE IS EVALUATED 
 
 Depending on the project's objective, multiple machine learning algorithms were implemented and compared, allowing a deeper understanding of:
 
