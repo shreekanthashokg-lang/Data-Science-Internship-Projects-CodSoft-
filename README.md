@@ -195,7 +195,8 @@ The dashboard visualizes the effects of these techniques and illustrates how car
 
 The dashboard goes beyond simply displaying performance metrics.
 
-Instead, it emphasizes visual interpretation of model behavior, making technical results easier to understand and communicate.
+Instead :
+it emphasizes VISUALIZE interpretation of model behavior, making technical results easier to understand and communicate.
 
 Evaluation Visualizations Include
 Accuracy comparison graphs
