@@ -109,7 +109,6 @@ Project-Specific Metrics
 
 Where applicable, additional evaluation metrics were used to ensure that each model was assessed using criteria relevant to its specific problem domain.
 
-The comparative visualizations help demonstrate not only which model performed better but also why certain models outperformed others, providing deeper insight into algorithm behavior.
 
 📈 ANALYTICAL INSIGHTS THROUGH VISUALIZATION 
 
