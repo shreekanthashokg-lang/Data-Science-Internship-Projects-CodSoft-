@@ -191,8 +191,7 @@ Variable optimization
 
 The dashboard visualizes the effects of these techniques and illustrates how careful feature engineering can substantially improve machine learning outcomes.
 
-📊 Performance Evaluation & Model Interpretation
-
+📊 PERFORMANCE EVALUATION AND MODEL INTERPRETATION. 
 The dashboard goes beyond simply displaying performance metrics.
 
 Instead :
